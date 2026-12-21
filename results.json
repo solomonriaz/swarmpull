@@ -1,0 +1,145 @@
+{
+  "seeds": 5,
+  "cases": {
+    "origin only": {
+      "finished": 5,
+      "ticks": 1280.2,
+      "median": 1250.6,
+      "origin_copies": 200.0,
+      "bound": 1280.0
+    },
+    "peers, in order": {
+      "finished": 5,
+      "ticks": 257,
+      "median": 257.0,
+      "origin_copies": 40.0,
+      "bound": 61.0
+    },
+    "peers, random chunk": {
+      "finished": 5,
+      "ticks": 63,
+      "median": 63.0,
+      "origin_copies": 9.69,
+      "bound": 61.0
+    },
+    "peers, rarest chunk": {
+      "finished": 5,
+      "ticks": 63,
+      "median": 63.0,
+      "origin_copies": 9.69,
+      "bound": 61.0
+    },
+    "in order, thrifty origin": {
+      "finished": 5,
+      "ticks": 68.6,
+      "median": 68.1,
+      "origin_copies": 1.0,
+      "bound": 61.0
+    },
+    "random, thrifty origin": {
+      "finished": 5,
+      "ticks": 66,
+      "median": 66.0,
+      "origin_copies": 1.0,
+      "bound": 61.0
+    },
+    "rarest, thrifty origin": {
+      "finished": 5,
+      "ticks": 66,
+      "median": 66.0,
+      "origin_copies": 1.0,
+      "bound": 61.0
+    },
+    "origin only, 1% crash": {
+      "finished": 0,
+      "ticks": 5000,
+      "median": 5000.0,
+      "origin_copies": 781.25,
+      "bound": 1280.0
+    },
+    "rarest, 1% crash": {
+      "finished": 5,
+      "ticks": 96,
+      "median": 64.0,
+      "origin_copies": 11.65,
+      "bound": 61.0
+    },
+    "rarest, thrifty, 1% crash": {
+      "finished": 5,
+      "ticks": 110.8,
+      "median": 67.2,
+      "origin_copies": 1.01,
+      "bound": 61.0
+    },
+    "rarest, leave when done": {
+      "finished": 5,
+      "ticks": 63,
+      "median": 63.0,
+      "origin_copies": 9.7,
+      "bound": 61.0
+    },
+    "rarest, thrifty, leave when done": {
+      "finished": 5,
+      "ticks": 66,
+      "median": 66.0,
+      "origin_copies": 1.0,
+      "bound": 61.0
+    },
+    "origin only, 25 machines": {
+      "finished": 5,
+      "ticks": 160,
+      "median": 159.0,
+      "origin_copies": 25.0,
+      "bound": 160.0
+    },
+    "rarest, 25 machines": {
+      "finished": 5,
+      "ticks": 47,
+      "median": 47.0,
+      "origin_copies": 7.19,
+      "bound": 45.7
+    },
+    "origin only, 50 machines": {
+      "finished": 5,
+      "ticks": 320,
+      "median": 317.0,
+      "origin_copies": 50.0,
+      "bound": 320.0
+    },
+    "rarest, 50 machines": {
+      "finished": 5,
+      "ticks": 55,
+      "median": 54.9,
+      "origin_copies": 8.44,
+      "bound": 53.3
+    },
+    "origin only, 100 machines": {
+      "finished": 5,
+      "ticks": 640.4,
+      "median": 628.0,
+      "origin_copies": 100.0,
+      "bound": 640.0
+    },
+    "rarest, 100 machines": {
+      "finished": 5,
+      "ticks": 60.2,
+      "median": 60.0,
+      "origin_copies": 9.22,
+      "bound": 58.2
+    },
+    "origin only, 400 machines": {
+      "finished": 5,
+      "ticks": 2560.2,
+      "median": 2498.8,
+      "origin_copies": 400.0,
+      "bound": 2560.0
+    },
+    "rarest, 400 machines": {
+      "finished": 5,
+      "ticks": 65,
+      "median": 65.0,
+      "origin_copies": 10.0,
+      "bound": 62.4
+    }
+  }
+}
