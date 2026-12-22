@@ -7,6 +7,11 @@ server and from each other. When the machines share what they already have,
 the last one finishes in 63 ticks instead of 1,280. No schedule could do it in
 fewer than 61.
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/results-dark.svg">
+  <img src="assets/results-light.svg" alt="Sharing chunks gets close to the fastest time possible. server only 1,280; sharing, chunks in order 257; sharing, rarest chunk first 63; lower bound 61">
+</picture>
+
 ## Inspired by Alibaba Cloud
 
 Alibaba Cloud created [Dragonfly](https://d7y.io/) in 2015 and
